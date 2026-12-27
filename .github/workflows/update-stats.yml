@@ -21,7 +21,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: "username=gaminghackintosh&layout=compact&langs_count=5&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF"
+          options: "username=gaminghackintosh&layout=compact&langs_count=5&hide_border=true&bg_color=F5F0E6&title_color=5C4B3B&text_color=796E62"
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
