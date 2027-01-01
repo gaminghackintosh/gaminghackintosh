@@ -1,5 +1,3 @@
-<div align="left">
-
 <h2>Bienvenue sur mon profil 👐</h2>
 
 <p>
