@@ -1,8 +1,8 @@
 
       <svg
-        width="467"
+        width="323.29999876022333"
         height="195"
-        viewBox="0 0 467 195"
+        viewBox="0 0 323.29999876022333 195"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -124,7 +124,7 @@
           rx="12"
           height="99%"
           stroke="#D4C5AE"
-          width="466"
+          width="322.29999876022333"
           fill="url(#gradient)"
           stroke-opacity="1"
         />
@@ -150,18 +150,7 @@
           transform="translate(0, 55)"
         >
           
-    <g data-testid="rank-circle"
-          transform="translate(390.5, 47.5)">
-        <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
-        <circle class="rank-circle" cx="-10" cy="8" r="40" />
-        <g class="rank-text">
-          
-        <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C+
-        </text>
-      
-        </g>
-      </g>
+    
     <svg x="0" y="0">
       <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms" transform="translate(25, 0)">
