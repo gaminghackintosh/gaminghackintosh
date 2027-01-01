@@ -1,5 +1,11 @@
-### Bienvenue sur mon profil 👐
+<div align="left">
 
-I build web experiences and open-source tools.
+<h2>Bienvenue sur mon profil 👐</h2>
 
-![Top Languages](./profile/top-langs.svg)
+<p>
+  I build web experiences and open-source tools.
+</p>
+
+![GitHub Stats](./profile/stats.svg)
+
+</div>

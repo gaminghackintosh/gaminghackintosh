@@ -17,21 +17,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate Top Languages
+      - name: Generate Stats Card
         uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: top-langs
-          options: "username=gaminghackintosh&layout=compact&langs_count=5&hide_border=true&bg_color=00000000&title_color=d4a373&text_color=8b949e"
-          path: profile/top-langs.svg
+          card: stats
+          options: "username=${{ github.repository_owner }}&show_icons=true&hide_border=false&hide_rank=true&bg_color=35,F5F0E6,E8DCC8&title_color=5C4B3B&text_color=796E62&icon_color=8B5A2B&border_color=D4C5AE&border_radius=12"
+          path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Commit generated card
+        if: ${{ !env.ACT }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/top-langs.svg
+          git add profile/stats.svg
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
